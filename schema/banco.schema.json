@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ericksonmc.github.io/bancos-de-venezuela/schema/banco.schema.json",
+  "title": "Institución bancaria de Venezuela",
+  "type": "object",
+  "required": ["codigo", "nombre", "nombre_corto", "tipo", "naturaleza", "swift", "sitio_web", "activo"],
+  "additionalProperties": false,
+  "properties": {
+    "codigo": {
+      "type": "string",
+      "description": "Código de 4 dígitos asignado por el BCV, usado en pago móvil y transferencias.",
+      "pattern": "^[0-9]{4}$"
+    },
+    "nombre": {
+      "type": "string",
+      "description": "Razón social oficial, tal como aparece en el documento del BCV.",
+      "minLength": 3
+    },
+    "nombre_corto": {
+      "type": "string",
+      "description": "Nombre comercial o abreviado de uso común.",
+      "minLength": 2
+    },
+    "tipo": {
+      "type": "string",
+      "enum": ["central", "universal", "comercial", "microfinanciero", "instituto_municipal"]
+    },
+    "naturaleza": {
+      "type": "string",
+      "enum": ["publico", "privado"]
+    },
+    "swift": {
+      "type": ["string", "null"],
+      "pattern": "^[A-Z0-9]{8}([A-Z0-9]{3})?$"
+    },
+    "sitio_web": {
+      "type": ["string", "null"],
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "activo": {
+      "type": "boolean",
+      "description": "Indica si la institución sigue activa en el listado más reciente del BCV."
+    }
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "fuente": {
+    "organismo": "Banco Central de Venezuela",
+    "documento": "Instituciones Bancarias Participantes (IBP) en el SCCE",
+    "url": "https://www.bcv.org.ve/system/files/documentos/ibp_activas_en_el_scce_2025.pdf",
+    "anio": 2025
+  },
+  "actualizado": "2026-08-17",
+  "bancos": [
+    {
+      "codigo": "0001",
+      "nombre": "BANCO CENTRAL DE VENEZUELA",
+      "nombre_corto": "Banco Central de Venezuela",
+      "tipo": "central",
+      "naturaleza": "publico",
+      "swift": null,
+      "sitio_web": "https://www.bcv.org.ve",
+      "activo": true
+    },
+    {
+      "codigo": "0102",
+      "nombre": "BANCO DE VENEZUELA, S.A. BANCO UNIVERSAL",
+      "nombre_corto": "Banco de Venezuela",
+      "tipo": "universal",
+      "naturaleza": "publico",
+      "swift": null,
+      "sitio_web": "https://www.bancodevenezuela.com",
+      "activo": true
+    },
+    {
+      "codigo": "0104",
+      "nombre": "BANCO VENEZOLANO DE CRÉDITO, S.A BANCO UNIVERSAL",
+      "nombre_corto": "Banco Venezolano de Crédito",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0105",
+      "nombre": "BANCO MERCANTIL C.A., BANCO UNIVERSAL",
+      "nombre_corto": "Banco Mercantil",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": "https://www.mercantilbanco.com",
+      "activo": true
+    },
+    {
+      "codigo": "0108",
+      "nombre": "BANCO PROVINCIAL, S.A. BANCO UNIVERSAL",
+      "nombre_corto": "Banco Provincial",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": "https://www.provincial.com",
+      "activo": true
+    },
+    {
+      "codigo": "0114",
+      "nombre": "BANCO DEL CARIBE C.A., BANCO UNIVERSAL",
+      "nombre_corto": "Banco del Caribe",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": "https://www.bancaribe.com.ve",
+      "activo": true
+    },
+    {
+      "codigo": "0115",
+      "nombre": "BANCO EXTERIOR C.A., BANCO UNIVERSAL",
+      "nombre_corto": "Banco Exterior",
+      "tipo": "universal",
+      "naturaleza": "publico",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0128",
+      "nombre": "BANCO CARONÍ C.A., BANCO UNIVERSAL",
+      "nombre_corto": "Banco Caroní",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0134",
+      "nombre": "BANESCO BANCO UNIVERSAL, C.A.",
+      "nombre_corto": "Banesco",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": "https://www.banesco.com",
+      "activo": true
+    },
+    {
+      "codigo": "0137",
+      "nombre": "BANCO SOFITASA BANCO UNIVERSAL, C.A.",
+      "nombre_corto": "Sofitasa",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": "https://www.sofitasa.com",
+      "activo": true
+    },
+    {
+      "codigo": "0138",
+      "nombre": "BANCO PLAZA, BANCO UNIVERSAL",
+      "nombre_corto": "Banco Plaza",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0146",
+      "nombre": "BANCO DE LA GENTE EMPRENDEDORA C.A.",
+      "nombre_corto": "Bangente",
+      "tipo": "microfinanciero",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": "https://www.bangente.com.ve",
+      "activo": true
+    },
+    {
+      "codigo": "0151",
+      "nombre": "BANCO FONDO COMÚN, C.A BANCO UNIVERSAL",
+      "nombre_corto": "Banco Fondo Común",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0156",
+      "nombre": "100% BANCO, BANCO COMERCIAL, C.A",
+      "nombre_corto": "100% Banco",
+      "tipo": "comercial",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0157",
+      "nombre": "DELSUR, BANCO UNIVERSAL C.A.",
+      "nombre_corto": "DelSur",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0163",
+      "nombre": "BANCO DEL TESORO C.A., BANCO UNIVERSAL",
+      "nombre_corto": "Banco del Tesoro",
+      "tipo": "universal",
+      "naturaleza": "publico",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0166",
+      "nombre": "BANCO AGRÍCOLA DE VENEZUELA C.A., BANCO UNIVERSAL",
+      "nombre_corto": "Banco Agrícola de Venezuela",
+      "tipo": "universal",
+      "naturaleza": "publico",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0168",
+      "nombre": "BANCRECER S.A., BANCO MICROFINANCIERO",
+      "nombre_corto": "Bancrecer",
+      "tipo": "microfinanciero",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": "https://www.bancrecer.com.ve",
+      "activo": true
+    },
+    {
+      "codigo": "0169",
+      "nombre": "R4, BANCO MICROFINANCIERO, C.A.",
+      "nombre_corto": "R4 Banco Microfinanciero",
+      "tipo": "microfinanciero",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": "https://r4conecta.io",
+      "activo": true
+    },
+    {
+      "codigo": "0171",
+      "nombre": "BANCO ACTIVO C.A., BANCO UNIVERSAL",
+      "nombre_corto": "Banco Activo",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": "https://www.bancoactivo.com",
+      "activo": true
+    },
+    {
+      "codigo": "0172",
+      "nombre": "BANCAMIGA BANCO UNIVERSAL, C.A.",
+      "nombre_corto": "Bancamiga",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": "https://www.bancamiga.com",
+      "activo": true
+    },
+    {
+      "codigo": "0173",
+      "nombre": "BANCO INTERNACIONAL DE DESARROLLO C.A., BANCO UNIVERSAL",
+      "nombre_corto": "Banco Internacional de Desarrollo",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0174",
+      "nombre": "BANPLUS BANCO UNIVERSAL, C.A.",
+      "nombre_corto": "Banplus",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": "https://www.banplus.com",
+      "activo": true
+    },
+    {
+      "codigo": "0175",
+      "nombre": "BANCO DIGITAL DE LOS TRABAJADORES, BANCO UNIVERSAL C.A.",
+      "nombre_corto": "Bancotrabajo",
+      "tipo": "universal",
+      "naturaleza": "publico",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0177",
+      "nombre": "BANCO DE LA FUERZA ARMADA NACIONAL BOLIVARIANA, B.U.",
+      "nombre_corto": "BANFANB",
+      "tipo": "universal",
+      "naturaleza": "publico",
+      "swift": null,
+      "sitio_web": "https://www.banfanb.com.ve",
+      "activo": true
+    },
+    {
+      "codigo": "0178",
+      "nombre": "N58 BANCO DIGITAL, BANCO MICROFINANCIERO",
+      "nombre_corto": "N58 Banco Digital",
+      "tipo": "microfinanciero",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0191",
+      "nombre": "BANCO NACIONAL DE CRÉDITO C.A., BANCO UNIVERSAL",
+      "nombre_corto": "BNC",
+      "tipo": "universal",
+      "naturaleza": "privado",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    },
+    {
+      "codigo": "0601",
+      "nombre": "INSTITUTO MUNICIPAL DE CRÉDITO POPULAR",
+      "nombre_corto": "IMCP",
+      "tipo": "instituto_municipal",
+      "naturaleza": "publico",
+      "swift": null,
+      "sitio_web": null,
+      "activo": true
+    }
+  ]
+}

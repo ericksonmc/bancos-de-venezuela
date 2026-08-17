@@ -19,3 +19,10 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Los datos contenidos en el directorio `data/` (código y nombre de cada institución) provienen
+del listado público del Banco Central de Venezuela y se distribuyen bajo dominio público / CC0,
+en la medida en que la ley lo permita. Los campos complementarios (nombre corto, tipo, naturaleza,
+SWIFT, sitio web) fueron agregados por la comunidad y se distribuyen bajo la misma licencia MIT.

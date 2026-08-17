@@ -1,0 +1,29 @@
+codigo,nombre,nombre_corto,tipo,naturaleza,swift,sitio_web,activo
+0001,BANCO CENTRAL DE VENEZUELA,Banco Central de Venezuela,central,publico,,https://www.bcv.org.ve,true
+0102,"BANCO DE VENEZUELA, S.A. BANCO UNIVERSAL",Banco de Venezuela,universal,publico,,https://www.bancodevenezuela.com,true
+0104,"BANCO VENEZOLANO DE CRÉDITO, S.A BANCO UNIVERSAL",Banco Venezolano de Crédito,universal,privado,,,true
+0105,"BANCO MERCANTIL C.A., BANCO UNIVERSAL",Banco Mercantil,universal,privado,,https://www.mercantilbanco.com,true
+0108,"BANCO PROVINCIAL, S.A. BANCO UNIVERSAL",Banco Provincial,universal,privado,,https://www.provincial.com,true
+0114,"BANCO DEL CARIBE C.A., BANCO UNIVERSAL",Banco del Caribe,universal,privado,,https://www.bancaribe.com.ve,true
+0115,"BANCO EXTERIOR C.A., BANCO UNIVERSAL",Banco Exterior,universal,publico,,,true
+0128,"BANCO CARONÍ C.A., BANCO UNIVERSAL",Banco Caroní,universal,privado,,,true
+0134,"BANESCO BANCO UNIVERSAL, C.A.",Banesco,universal,privado,,https://www.banesco.com,true
+0137,"BANCO SOFITASA BANCO UNIVERSAL, C.A.",Sofitasa,universal,privado,,https://www.sofitasa.com,true
+0138,"BANCO PLAZA, BANCO UNIVERSAL",Banco Plaza,universal,privado,,,true
+0146,BANCO DE LA GENTE EMPRENDEDORA C.A.,Bangente,microfinanciero,privado,,https://www.bangente.com.ve,true
+0151,"BANCO FONDO COMÚN, C.A BANCO UNIVERSAL",Banco Fondo Común,universal,privado,,,true
+0156,"100% BANCO, BANCO COMERCIAL, C.A",100% Banco,comercial,privado,,,true
+0157,"DELSUR, BANCO UNIVERSAL C.A.",DelSur,universal,privado,,,true
+0163,"BANCO DEL TESORO C.A., BANCO UNIVERSAL",Banco del Tesoro,universal,publico,,,true
+0166,"BANCO AGRÍCOLA DE VENEZUELA C.A., BANCO UNIVERSAL",Banco Agrícola de Venezuela,universal,publico,,,true
+0168,"BANCRECER S.A., BANCO MICROFINANCIERO",Bancrecer,microfinanciero,privado,,https://www.bancrecer.com.ve,true
+0169,"R4, BANCO MICROFINANCIERO, C.A.",R4 Banco Microfinanciero,microfinanciero,privado,,https://r4conecta.io,true
+0171,"BANCO ACTIVO C.A., BANCO UNIVERSAL",Banco Activo,universal,privado,,https://www.bancoactivo.com,true
+0172,"BANCAMIGA BANCO UNIVERSAL, C.A.",Bancamiga,universal,privado,,https://www.bancamiga.com,true
+0173,"BANCO INTERNACIONAL DE DESARROLLO C.A., BANCO UNIVERSAL",Banco Internacional de Desarrollo,universal,privado,,,true
+0174,"BANPLUS BANCO UNIVERSAL, C.A.",Banplus,universal,privado,,https://www.banplus.com,true
+0175,"BANCO DIGITAL DE LOS TRABAJADORES, BANCO UNIVERSAL C.A.",Bancotrabajo,universal,publico,,,true
+0177,"BANCO DE LA FUERZA ARMADA NACIONAL BOLIVARIANA, B.U.",BANFANB,universal,publico,,https://www.banfanb.com.ve,true
+0178,"N58 BANCO DIGITAL, BANCO MICROFINANCIERO",N58 Banco Digital,microfinanciero,privado,,,true
+0191,"BANCO NACIONAL DE CRÉDITO C.A., BANCO UNIVERSAL",BNC,universal,privado,,,true
+0601,INSTITUTO MUNICIPAL DE CRÉDITO POPULAR,IMCP,instituto_municipal,publico,,,true

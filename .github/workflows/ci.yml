@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validar-y-construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validar data/bancos.json
+        run: node scripts/validate.mjs
+
+      - name: Generar formatos derivados y dist/
+        run: node scripts/build.mjs
+
+      - name: Verificar que data/bancos.csv y data/bancos.min.json estén al día
+        run: git diff --exit-code data/
